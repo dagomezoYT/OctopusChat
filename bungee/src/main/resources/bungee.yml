@@ -1,0 +1,6 @@
+name: OctopusChat
+version: ${version}
+main: org.natth.octopuschat.bungee.OctopusChatBungee
+author: natth
+description: Synchronizes chat and nicks across the network
+depends: [LuckPerms]

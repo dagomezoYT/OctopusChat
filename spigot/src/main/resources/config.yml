@@ -1,0 +1,42 @@
+# OctopusChat Config
+
+chat:
+  # Formato por defecto: {prefix} {player} {suffix}: {message}
+  # Nota: El plugin añadirá un espacio automáticamente entre el prefix y el player si no lo hay.
+  format: "{prefix}{player}{suffix} &8: &f{message}"
+
+nametag:
+  format: "{prefix}{player}{suffix}"
+
+# Formatos específicos por grupo (LuckPerms).
+# Puedes definir diseños únicos para cada rango aquí.
+# Si un grupo no está aquí, usará los formatos de arriba.
+group-formats:
+  owner:
+    chat: "{prefix}&e&l{player}&r{suffix} &b&l» &f{message}"
+    nametag: "{prefix}&e&l"
+    tablist: "{prefix}&e&l{player}"
+  admin:
+    chat: "{prefix}&c{player}&r{suffix} &8: &f{message}"
+    nametag: "{prefix}&c"
+    tablist: "{prefix}&c{player}"
+
+tablist:
+  header:
+    - "&8&m                                                "
+    - "       &#FF5555&lO&#FFAA00&lc&#FFFF55&lt&#55FF55&lo&#55FFFF&lp&#5555FF&lu&#FF55FF&ls "
+    - ""
+  footer:
+    - ""
+    - "  &#00AAAA&lPing: &f%player_ping% ms  "
+    - "  &#00AAAA&lOnline: &f%server_online%  "
+    - "&8&m                                                "
+
+# Lista de Emotes. Todo texto que coincida con la llave (ej. :vip:) será reemplazado por su valor.
+emotes:
+  enabled: true
+  list:
+    ":vip:": "&#FFD700⭐"
+    ":premium:": "%player_head_placeholder_here%" # Usa comandos PlaceholderAPI si lo tienes.
+    ":check:": "&a✔"
+    ":cross:": "&c✖"

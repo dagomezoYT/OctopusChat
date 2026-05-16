@@ -1,0 +1,17 @@
+name: OctopusChat
+version: ${version}
+main: org.natth.octopuschat.spigot.OctopusChatSpigot
+
+author: natth
+description: Custom Chat, Tablist and Nametag system with LuckPerms support
+depend: [LuckPerms]
+
+commands:
+  nick:
+    description: "Sets your nickname"
+    aliases: [nickname]
+    permission: octopuschat.nick
+  octopuschat:
+    description: "OctopusChat Admin command"
+    permission: octopuschat.admin
+    aliases: [ochat]

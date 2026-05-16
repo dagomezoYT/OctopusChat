@@ -1,0 +1,5 @@
+rootProject.name = 'OctopusChat'
+include 'core'
+include 'spigot'
+include 'bungee'
+include 'velocity'
